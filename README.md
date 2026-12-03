@@ -20,3 +20,4 @@ Here are some ideas to get you started:
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=I'm+learning+that+i+don't+know)](https://git.io/typing-svg)
   
 [![Gmail Badge](https://img.shields.io/badge/-necsrky@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:necsrky@gmail.com)](mailto:necsrky@gmail.com)
+<a href="https://nejdet.sarikaya.site/"><img height="25" src="https://img.shields.io/badge/Kişisel%20Web%20Sitesi-8A2BE2"></a>
